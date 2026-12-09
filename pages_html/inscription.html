@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inscription - IIT</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <img class="logo" src="../images/logo IIT.png" alt="Logo IIT">
+    <h1>Université Nord Américaine Privée : Institut International de Technologie</h1>
+  </header>
+  <img class="campus" src="../images/campus.jfif" alt="Campus de l'IIT">
+  <nav><a class="" href="../index.html">Accueil</a>
+<a class="active" href="inscription.html">Inscription</a>
+<a class="" href="galerie.html">Galerie</a></nav>
+  <main>
+    
+<h2 class="page-title">Inscription étudiant</h2>
+<form action="#" method="post">
+  <fieldset>
+    <legend>Inscription étudiant</legend>
+    <div class="form-row"><label for="nom">Nom :</label><input id="nom" name="nom" type="text" required></div>
+    <div class="form-row"><label for="prenom">Prénom :</label><input id="prenom" name="prenom" type="text" required></div>
+    <div class="form-row"><label for="naissance">Naissance :</label><input id="naissance" name="naissance" type="date"></div>
+    <div class="form-row"><label>Sexe :</label>
+      <input id="masculin" name="sexe" type="radio" value="Masculin"> <label for="masculin" style="min-width:auto">Masculin</label>
+      <input id="feminin" name="sexe" type="radio" value="Féminin"> <label for="feminin" style="min-width:auto">Féminin</label>
+    </div>
+    <div class="form-row"><label for="pays">Pays :</label>
+      <select id="pays" name="pays"><option>Tunisie</option><option>France</option><option>Algérie</option><option>Autre</option></select>
+    </div>
+    <div class="form-row"><label>Langues :</label>
+      <input id="arabe" type="checkbox" name="langues" value="Arabe"> <label for="arabe" style="min-width:auto">Arabe</label>
+      <input id="francais" type="checkbox" name="langues" value="Français"> <label for="francais" style="min-width:auto">Français</label>
+      <input id="anglais" type="checkbox" name="langues" value="Anglais"> <label for="anglais" style="min-width:auto">Anglais</label>
+    </div>
+    <div class="form-row"><label for="photo">Image :</label><input id="photo" name="photo" type="file" accept="image/*"></div>
+    <div class="form-row"><button type="submit">Valider</button> <button type="reset">Annuler</button></div>
+  </fieldset>
+</form>
+
+  </main>
+  <footer>
+    <p>Route Mharza Km 1.5, Sfax, Tunisie</p>
+    <p>Tél : +216 74 462 020</p>
+    <p>Mail : contact@iit.tn</p>
+  </footer>
+</body>
+</html>
